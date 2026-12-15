@@ -31,6 +31,7 @@ sphinx:
     - sphinx_proof
     - sphinx_inline_tabs
   config:
+    language: en_GB  # British English: pages are marked lang="en-GB" for screen readers
     mathjax3_config:
       "HTML-CSS": {
         matchFontHeight: true,

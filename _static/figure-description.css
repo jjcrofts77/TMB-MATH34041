@@ -1,0 +1,25 @@
+/* Long text descriptions of figures and videos: a plain, low-key toggle (native <details>). */
+details.figure-description {
+  margin: 0.25rem 0 1.25rem;
+}
+details.figure-description > summary {
+  cursor: pointer;
+  width: fit-content;
+  font-size: 0.85em;
+  color: var(--pst-color-text-muted);
+}
+details.figure-description > summary:hover {
+  color: var(--pst-color-text-base);
+  text-decoration: underline;
+}
+details.figure-description > summary:focus-visible {
+  outline: 2px solid var(--pst-color-accent);
+  outline-offset: 2px;
+}
+details.figure-description[open] {
+  border-left: 3px solid var(--pst-color-border);
+  padding-left: 0.9rem;
+}
+details.figure-description[open] > summary {
+  margin-bottom: 0.5rem;
+}
