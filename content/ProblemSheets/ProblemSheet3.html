@@ -1,13 +1,12 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en-GB" data-content_root="../../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Problem Sheet 3: Basic network measures &#8212; Topics in Mathematical Biology MATH34041</title>
   
@@ -15,99 +14,91 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-  
-  <link href="../../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=5b4479735964841361fd" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
-    <link rel="stylesheet" href="../../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/proof.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/tabs.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/myfonts.css" />
-    <link rel="stylesheet" type="text/css" href="../../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/myfonts.css?v=fb5a47b2" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=5b4479735964841361fd" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd" />
-  <script src="../../_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=5b4479735964841361fd"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
-    <script src="../../_static/jquery.js"></script>
-    <script src="../../_static/underscore.js"></script>
-    <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="../../_static/doctools.js"></script>
-    <script src="../../_static/clipboard.min.js"></script>
-    <script src="../../_static/copybutton.js"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
-    <script src="../../_static/tabs.js"></script>
+    <script src="../../_static/documentation_options.js?v=4993b12b"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="../../_static/tabs.js?v=3ee01567"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../../_static/translations.js?v=e16899fb"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="../../_static/sphinx-thebe.js"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"HTML-CSS": {"matchFontHeight": true, "scale": 110}, "options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'content/ProblemSheets/ProblemSheet3';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Problem Sheet 4: Network models" href="ProblemSheet4.html" />
     <link rel="prev" title="Problem Sheet 2: The mathematics of networks" href="ProblemSheet2.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:language" content="en-GB"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
 
-  
-  
-  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
-
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -115,7 +106,6 @@ const thebe_selector_output = ".output, .cell_output"
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -123,16 +113,65 @@ const thebe_selector_output = ".output, .cell_output"
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
   
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -147,6 +186,8 @@ const thebe_selector_output = ".output, .cell_output"
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="../../intro.html">
   
@@ -160,11 +201,18 @@ const thebe_selector_output = ".output, .cell_output"
     
     
     <img src="../../_static/FoldedBrainHeatDist.png" class="logo__image only-light" alt="Topics in Mathematical Biology MATH34041 - Home"/>
-    <script>document.write(`<img src="../../_static/FoldedBrainHeatDist.png" class="logo__image only-dark" alt="Topics in Mathematical Biology MATH34041 - Home"/>`);</script>
+    <img src="../../_static/FoldedBrainHeatDist.png" class="logo__image only-dark pst-js-only" alt="Topics in Mathematical Biology MATH34041 - Home"/>
   
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -176,14 +224,14 @@ const thebe_selector_output = ".output, .cell_output"
         </ul>
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Part II - Network Science</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter0/Chapter0Intro.html">Chapter 0 Network analysis in Python</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter0/Chapter0Intro.html">Chapter 0 Network analysis in Python</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter0/PythonBasics.html">0.1 Basics in Python</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter0/NumpyAndMatplotlib.html">0.2 Introduction to the NumPy and Matplotlib libraries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter0/PythonNetworkX.html">0.3 Introduction to the NetworkX Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter0/PythonNetworkExample.html">0.4 Python Network Example</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter1/Chapter1Intro.html">Chapter 1 Introduction and Basic Concepts</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter1/Chapter1Intro.html">Chapter 1 Introduction and Basic Concepts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter1/Network.html">1.1 What are Networks?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter1/BasicStats.html">1.2 Basic Statistics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter1/BSWalksAndPaths.html">1.3 Traversing a network: walks and paths</a></li>
@@ -191,34 +239,35 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter1/SpectralProperties.html">1.5 Spectral Properties of Networks</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter1/FurtherReading.html">1.6 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter2/Chapter2Intro.html">Chapter 2 Network Models</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter2/Chapter2Intro.html">Chapter 2 Network Models</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter2/RandomGraphs.html">2.1 Random Graphs</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter2/SmallWorlds.html">2.2 Small-Worlds</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter2/NetworkGrowth.html">2.3 Modelling Network Growth</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter2/FurtherReading.html">2.4 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter3/Chapter3Intro.html">Chapter 3 Additional Summary Statistics and Useful Concepts</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-4"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter3/Chapter3Intro.html">Chapter 3 Additional Summary Statistics and Useful Concepts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter3/CentralityMeasures.html">3.1 Centrality Measures</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter3/CommunityDetection.html">3.2 Community Detection</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter3/FurtherReading.html">3.3 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter4/Chapter4Intro.html">Chapter 4 Complex Networks in Biology</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-5"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../notebooks/Chapter4/Chapter4Intro.html">Chapter 4 Complex Networks in Biology</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter4/NetworkNeuro.html">4.1 Network Neuroscience</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter4/MolecularNetworks.html">4.2 Molecular Networks</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../notebooks/Chapter4/DiseaseNetworks.html">4.3 Disease Networks</a></li>
 </ul>
-</li>
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="ProblemSheets.html">Problem Sheets</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-6"><i class="fa-solid fa-chevron-down"></i></label><ul class="current">
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="ProblemSheets.html">Problem Sheets</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ProblemSheet1.html">Problem Sheet 1</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ProblemSheet2.html">Problem Sheet 2</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">Problem Sheet 3</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ProblemSheet4.html">Problem Sheet 4</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ProblemSheet5.html">Problem Sheet 5</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ProblemSheet6.html">Problem Sheet 6</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../coursework/CourseworkTemplate.html">Coursework Assessment and Specification</a></li>
 
 
@@ -230,14 +279,19 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -246,14 +300,14 @@ const thebe_selector_output = ".output, .cell_output"
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -315,7 +369,7 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -329,24 +383,16 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
+</button>
 
 </div></div>
       
@@ -370,11 +416,21 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
   <p><a href="https://colab.research.google.com/github/jjcrofts77/TMB-MATH34041/blob/main/content/ProblemSheets/ProblemSheet3.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a></p>
 <section class="tex2jax_ignore mathjax_ignore" id="problem-sheet-3-basic-network-measures">
-<h1>Problem Sheet 3: Basic network measures<a class="headerlink" href="#problem-sheet-3-basic-network-measures" title="Permalink to this heading">#</a></h1>
+<h1>Problem Sheet 3: Basic network measures<a class="headerlink" href="#problem-sheet-3-basic-network-measures" title="Link to this heading">#</a></h1>
+<p>Run the code cell below first: it loads the three packages that every code box in this sheet uses (the same three lines start every notebook in this book).</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>               <span class="c1"># arrays</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">networkx</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">nx</span>            <span class="c1"># networks</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>  <span class="c1"># plotting</span>
+</pre></div>
+</div>
+</div>
+</div>
 <ol class="arabic simple">
 <li><p>Read sections 3.1 and 4.5.2 of Estrada’s book. Write down a sentence or two about the most interesting thing you read.</p></li>
 </ol>
@@ -382,15 +438,20 @@ document.write(`
 <li><p>(a) Compute the Watts-Strogatz (WS) clustering coefficient and diameter of the following network.</p></li>
 </ol>
 <figure class="align-default" id="figq2">
-<a class="reference internal image-reference" href="../../_images/PS3Q2.png"><img alt="../../_images/PS3Q2.png" src="../../_images/PS3Q2.png" style="height: 350px;" /></a>
+<a class="reference internal image-reference" href="../../_images/PS3Q2.png"><img alt="A 4-regular network on 8 nodes drawn as an octagon: each node is joined to its two neighbours on the octagon and to the nodes two steps away on each side." src="../../_images/PS3Q2.png" style="height: 350px;" />
+</a>
 <figcaption>
-<p><span class="caption-number">Fig. 19 </span><span class="caption-text">A 4-regular network on 8 nodes</span><a class="headerlink" href="#figq2" title="Permalink to this image">#</a></p>
+<p><span class="caption-number">Fig. 22 </span><span class="caption-text">A 4-regular network on 8 nodes</span><a class="headerlink" href="#figq2" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>(b) Create a .csv file containing either an edge list or an adjacency matrix representing the network in <a class="reference internal" href="#figq2"><span class="std std-numref">Fig. 19</span></a>. Use the <em>pandas</em> package to read in the data. Using <em>NetworkX</em> create a graph object from this data and use it to confirm your results.</p>
+<div class="dropdown admonition">
+<p class="admonition-title">Text description of the figure</p>
+<p>Undirected network, nodes 1–8, 16 edges; ring of 8 nodes, each joined to its 2 nearest neighbours on each side. Edges: 1–2, 2–3, 3–4, 4–5, 5–6, 6–7, 7–8, 8–1 (the octagon), 1–3, 3–5, 5–7, 7–1 (a square on the odd nodes), 2–4, 4–6, 6–8, 8–2 (a square on the even nodes). Every node has degree 4.</p>
+</div>
+<p>(b) Create a .csv file containing either an edge list or an adjacency matrix representing the network in <a class="reference internal" href="#figq2"><span class="std std-numref">Fig. 22</span></a>. Use the <em>pandas</em> package to read in the data. Using <em>NetworkX</em> create a graph object from this data and use it to confirm your results.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q2(b)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q2(b)</span>
 
 <span class="c1"># read in data</span>
 
@@ -413,8 +474,13 @@ document.write(`
 <li><p>Compute both the global WS clustering coefficient and the transitivity index for the two networks below in the <span class="math notranslate nohighlight">\(n\to\infty\)</span> limit. Comment on any differences/similarities.</p></li>
 </ol>
 <figure class="align-default" id="figq4">
-<a class="reference internal image-reference" href="../../_images/PS3Q4.png"><img alt="../../_images/PS3Q4.png" src="../../_images/PS3Q4.png" style="height: 250px;" /></a>
+<a class="reference internal image-reference" href="../../_images/PS3Q4.png"><img alt="Two families of networks built from triangles: (a) triangles joined at a single central node; (b) triangles that all share one common edge. In each, a dashed or dotted line shows that the number of triangles grows without limit." src="../../_images/PS3Q4.png" style="height: 250px;" />
+</a>
 </figure>
+<div class="dropdown admonition">
+<p class="admonition-title">Text description of the figure</p>
+<p>(a) A network formed by joining triangles at a central node: one central node; the other nodes come in pairs, each pair joined to each other and both joined to the central node, so the triangles share only the central node. Three triangles (7 nodes, 9 edges) are drawn, and a dashed arc between two of the outer nodes indicates that further triangles continue. (b) A network formed of triangles all sharing a common edge: two nodes joined by one edge (the common edge), and a sequence of further nodes each joined to both of those two nodes and to nothing else. Three such nodes are drawn, with a dotted line between the second and third indicating that further nodes continue.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>In both figures dashed lines indicate that the number of triangles grows to infinity.</p>
@@ -423,12 +489,17 @@ document.write(`
 <li><p>(a) Compute the average path-length of the 1-dimensional lattice given in the figure below.</p></li>
 </ol>
 <figure class="align-default" id="figq5">
-<a class="reference internal image-reference" href="../../_images/PS3Q5.png"><img alt="../../_images/PS3Q5.png" src="../../_images/PS3Q5.png" style="height: 350px;" /></a>
+<a class="reference internal image-reference" href="../../_images/PS3Q5.png"><img alt="A 1-dimensional ring lattice of 21 nodes, numbered 1 to 21 around a circle, each joined only to its two immediate neighbours." src="../../_images/PS3Q5.png" style="height: 350px;" />
+</a>
 </figure>
+<div class="dropdown admonition">
+<p class="admonition-title">Text description of the figure</p>
+<p>Ring (cycle) of 21 nodes, each joined to its nearest neighbour on each side: edges 1–2, 2–3, 3–4, …, 20–21 and 21–1, 21 edges in total. The edges are drawn as double-headed arrows, i.e. links in both directions.</p>
+</div>
 <p>(b) In the code box below, write a Python script to confirm your result.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q5(b)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q5(b)</span>
 
 <span class="c1"># create a graphc object</span>
 
@@ -444,18 +515,23 @@ document.write(`
 <li><p>A fully connected network, <span class="math notranslate nohighlight">\(K_n\)</span>.</p></li>
 <li><p>A star network (i.e. a network in which one node has degree <span class="math notranslate nohighlight">\(n-1\)</span> and all other nodes have degree 1).</p></li>
 <li><p>A path network, <span class="math notranslate nohighlight">\(P_n\)</span>.</p></li>
-<li><p>A square lattice network on <span class="math notranslate nohighlight">\(n\)</span> nodes (see <a class="reference internal" href="#figq6"><span class="std std-numref">Fig. 20</span></a> for an example).</p></li>
+<li><p>A square lattice network on <span class="math notranslate nohighlight">\(n\)</span> nodes (see <a class="reference internal" href="#figq6"><span class="std std-numref">Fig. 23</span></a> for an example).</p></li>
 </ul>
 <figure class="align-default" id="figq6">
-<a class="reference internal image-reference" href="../../_images/PS3Q6.png"><img alt="../../_images/PS3Q6.png" src="../../_images/PS3Q6.png" style="height: 250px;" /></a>
+<a class="reference internal image-reference" href="../../_images/PS3Q6.png"><img alt="A square lattice on 121 nodes: an 11 by 11 grid in which each node is joined to its neighbours directly above, below, left and right." src="../../_images/PS3Q6.png" style="height: 250px;" />
+</a>
 <figcaption>
-<p><span class="caption-number">Fig. 20 </span><span class="caption-text">An example of a square lattice on <span class="math notranslate nohighlight">\(n=121\)</span> nodes</span><a class="headerlink" href="#figq6" title="Permalink to this image">#</a></p>
+<p><span class="caption-number">Fig. 23 </span><span class="caption-text">An example of a square lattice on <span class="math notranslate nohighlight">\(n=121\)</span> nodes</span><a class="headerlink" href="#figq6" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
+<div class="dropdown admonition">
+<p class="admonition-title">Text description of the figure</p>
+<p>Square lattice, 11 rows by 11 columns (121 nodes). Each node is joined to the adjacent nodes in its row and column only (no diagonals, no wrap-around), so interior nodes have degree 4, edge nodes degree 3 and the four corner nodes degree 2. There are 220 edges.</p>
+</div>
 <p>(b) Create an instance of each of the above networks on <span class="math notranslate nohighlight">\(n=121\)</span> nodes and use <em>NetworkX</em> to plot the networks in a 2 by 2 subplot. For each network, include a title consisting of the name of the network (e.g. star network), the size <span class="math notranslate nohighlight">\(n\)</span> of the network, and the diameter <span class="math notranslate nohighlight">\(D\)</span> of the network.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q6(b)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q6(b)</span>
 
 <span class="n">n</span> <span class="o">=</span> <span class="mi">121</span>
 
@@ -463,7 +539,7 @@ document.write(`
 
 <span class="c1"># compute the diameter D for each network</span>
 
-<span class="c1"># plot the resulting figures including the title: &#39;A X network on n=121 nodes with diameter D=X&#39;</span>
+<span class="c1"># plot the resulting figures including the title: 'A X network on n=121 nodes with diameter D=X'</span>
 </pre></div>
 </div>
 </div>
@@ -481,6 +557,43 @@ document.write(`
   \lim_{n\to\infty}\frac{D}{\ln{n}}&lt;\infty.
   \]</div>
 <hr class="docutils" />
+<ol class="arabic simple" start="8">
+<li><p>The <em>mean neighbour degree</em> of node <span class="math notranslate nohighlight">\(i\)</span> is the average degree of its neighbours,</p></li>
+</ol>
+<div class="math notranslate nohighlight">
+\[
+  k_{nn,i} = \frac{1}{k_i}\sum_{j\in\mathcal{N}(i)}k_j,
+  \]</div>
+<p>where <span class="math notranslate nohighlight">\(\mathcal{N}(i)\)</span> is the set of neighbours of node <span class="math notranslate nohighlight">\(i\)</span>.</p>
+<p>(a) Show that, for an undirected network, <span class="math notranslate nohighlight">\(k_{nn,i} = (A\mathbf{k})_i/k_i\)</span>, where <span class="math notranslate nohighlight">\(\mathbf{k}=A\mathbf{1}\)</span> is the vector of degrees.</p>
+<p>(b) In the code box below, write your own Python function <code class="docutils literal notranslate"><span class="pre">my_mean_neighbour_degree(G)</span></code> that loops over the nodes of a <em>NetworkX</em> graph <code class="docutils literal notranslate"><span class="pre">G</span></code> and returns a dictionary containing <span class="math notranslate nohighlight">\(k_{nn,i}\)</span> for every node <span class="math notranslate nohighlight">\(i\)</span>. (Use <code class="docutils literal notranslate"><span class="pre">G.neighbors(i)</span></code> and <code class="docutils literal notranslate"><span class="pre">G.degree(j)</span></code>.)</p>
+<p>(c) Load the human brain network <code class="docutils literal notranslate"><span class="pre">HumanBrainAdjMat.csv</span></code> from the <a class="reference external" href="https://github.com/jjcrofts77/TMB-MATH34041/tree/main/content/Data">Data folder</a> and check your function against the <em>NetworkX</em> function <code class="docutils literal notranslate"><span class="pre">nx.average_neighbor_degree()</span></code> and against the formula in (a).</p>
+<p>(d) Compare the mean of <span class="math notranslate nohighlight">\(k_{nn,i}\)</span> over all nodes with the mean degree <span class="math notranslate nohighlight">\(\langle k\rangle\)</span>. Which is larger? Can you explain why? (<em>Hint: a node with high degree is a neighbour of many nodes.</em>)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Q8(b)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">my_mean_neighbour_degree</span><span class="p">(</span><span class="n">G</span><span class="p">):</span>
+    <span class="n">knn</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="c1"># loop over the nodes i of G:</span>
+    <span class="c1">#     add up the degrees of the neighbours of i, then divide by the degree of i</span>
+    <span class="k">return</span> <span class="n">knn</span>
+
+<span class="c1"># Q8(c)</span>
+
+<span class="n">url</span> <span class="o">=</span> <span class="s1">'https://raw.githubusercontent.com/jjcrofts77/TMB-MATH34041/main/content/Data/HumanBrainAdjMat.csv'</span>
+
+<span class="c1"># read in the data and create a graph object</span>
+
+<span class="c1"># compare your function with nx.average_neighbor_degree() and with the formula in (a)</span>
+
+<span class="c1"># Q8(d)</span>
+
+<span class="c1"># mean of k_nn and mean degree &lt;k&gt;</span>
+</pre></div>
+</div>
+</div>
+</div>
 </section>
 
     <script type="text/x-thebe-config">
@@ -496,7 +609,7 @@ document.write(`
         },
         kernelOptions: {
             name: "python3",
-            path: "./content\ProblemSheets"
+            path: "./content/ProblemSheets"
         },
         predefinedOutput: true
     }
@@ -510,7 +623,7 @@ document.write(`
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="left-prev"
@@ -581,8 +694,8 @@ By Jonathan J Crofts
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=5b4479735964841361fd"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

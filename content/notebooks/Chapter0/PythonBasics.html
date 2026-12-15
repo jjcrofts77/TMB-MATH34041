@@ -1,13 +1,12 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en-GB" data-content_root="../../../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>0.1 Basics in Python &#8212; Topics in Mathematical Biology MATH34041</title>
   
@@ -15,99 +14,91 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="../../../_static/styles/bootstrap.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-  
-  <link href="../../../_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=5b4479735964841361fd" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css" />
-    <link rel="stylesheet" href="../../../_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../../_static/proof.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/tabs.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/myfonts.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/tabs.css?v=4c969af8" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/myfonts.css?v=fb5a47b2" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=5b4479735964841361fd" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd" />
-  <script src="../../../_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=5b4479735964841361fd"></script>
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
-    <script src="../../../_static/jquery.js"></script>
-    <script src="../../../_static/underscore.js"></script>
-    <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="../../../_static/doctools.js"></script>
-    <script src="../../../_static/clipboard.min.js"></script>
-    <script src="../../../_static/copybutton.js"></script>
-    <script src="../../../_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
-    <script src="../../../_static/tabs.js"></script>
+    <script src="../../../_static/documentation_options.js?v=4993b12b"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="../../../_static/tabs.js?v=3ee01567"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../../_static/togglebutton.js"></script>
+    <script src="../../../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../../../_static/translations.js?v=e16899fb"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../../_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="../../../_static/sphinx-thebe.js"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"HTML-CSS": {"matchFontHeight": true, "scale": 110}, "options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'content/notebooks/Chapter0/PythonBasics';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
     <link rel="next" title="0.2 Introduction to the NumPy and Matplotlib libraries" href="NumpyAndMatplotlib.html" />
     <link rel="prev" title="Chapter 0 Network analysis in Python" href="Chapter0Intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:language" content="en-GB"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
 
-  
-  
-  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
-
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../../search.html"
       method="get">
@@ -115,7 +106,6 @@ const thebe_selector_output = ".output, .cell_output"
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -123,16 +113,69 @@ const thebe_selector_output = ".output, .cell_output"
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
   
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -147,6 +190,8 @@ const thebe_selector_output = ".output, .cell_output"
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="../../../intro.html">
   
@@ -160,11 +205,18 @@ const thebe_selector_output = ".output, .cell_output"
     
     
     <img src="../../../_static/FoldedBrainHeatDist.png" class="logo__image only-light" alt="Topics in Mathematical Biology MATH34041 - Home"/>
-    <script>document.write(`<img src="../../../_static/FoldedBrainHeatDist.png" class="logo__image only-dark" alt="Topics in Mathematical Biology MATH34041 - Home"/>`);</script>
+    <img src="../../../_static/FoldedBrainHeatDist.png" class="logo__image only-dark pst-js-only" alt="Topics in Mathematical Biology MATH34041 - Home"/>
   
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -176,14 +228,14 @@ const thebe_selector_output = ".output, .cell_output"
         </ul>
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Part II - Network Science</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="Chapter0Intro.html">Chapter 0 Network analysis in Python</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul class="current">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="Chapter0Intro.html">Chapter 0 Network analysis in Python</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">0.1 Basics in Python</a></li>
 <li class="toctree-l2"><a class="reference internal" href="NumpyAndMatplotlib.html">0.2 Introduction to the NumPy and Matplotlib libraries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="PythonNetworkX.html">0.3 Introduction to the NetworkX Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="PythonNetworkExample.html">0.4 Python Network Example</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter1/Chapter1Intro.html">Chapter 1 Introduction and Basic Concepts</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter1/Chapter1Intro.html">Chapter 1 Introduction and Basic Concepts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter1/Network.html">1.1 What are Networks?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter1/BasicStats.html">1.2 Basic Statistics</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter1/BSWalksAndPaths.html">1.3 Traversing a network: walks and paths</a></li>
@@ -191,34 +243,35 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l2"><a class="reference internal" href="../Chapter1/SpectralProperties.html">1.5 Spectral Properties of Networks</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter1/FurtherReading.html">1.6 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter2/Chapter2Intro.html">Chapter 2 Network Models</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter2/Chapter2Intro.html">Chapter 2 Network Models</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter2/RandomGraphs.html">2.1 Random Graphs</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter2/SmallWorlds.html">2.2 Small-Worlds</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter2/NetworkGrowth.html">2.3 Modelling Network Growth</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter2/FurtherReading.html">2.4 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter3/Chapter3Intro.html">Chapter 3 Additional Summary Statistics and Useful Concepts</a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-4"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter3/Chapter3Intro.html">Chapter 3 Additional Summary Statistics and Useful Concepts</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter3/CentralityMeasures.html">3.1 Centrality Measures</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter3/CommunityDetection.html">3.2 Community Detection</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter3/FurtherReading.html">3.3 Further Reading</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter4/Chapter4Intro.html">Chapter 4 Complex Networks in Biology</a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-5"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Chapter4/Chapter4Intro.html">Chapter 4 Complex Networks in Biology</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter4/NetworkNeuro.html">4.1 Network Neuroscience</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter4/MolecularNetworks.html">4.2 Molecular Networks</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../Chapter4/DiseaseNetworks.html">4.3 Disease Networks</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../ProblemSheets/ProblemSheets.html">Problem Sheets</a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-6"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../ProblemSheets/ProblemSheets.html">Problem Sheets</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet1.html">Problem Sheet 1</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet2.html">Problem Sheet 2</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet3.html">Problem Sheet 3</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet4.html">Problem Sheet 4</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet5.html">Problem Sheet 5</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../ProblemSheets/ProblemSheet6.html">Problem Sheet 6</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../coursework/CourseworkTemplate.html">Coursework Assessment and Specification</a></li>
 
 
@@ -230,14 +283,19 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -246,14 +304,14 @@ const thebe_selector_output = ".output, .cell_output"
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -315,7 +373,7 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -329,27 +387,19 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -369,7 +419,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-python-and-add-ons">Installing Python and add-ons</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab">Google Colab</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-as-a-calculator">Python as a calculator</a></li>
@@ -394,33 +444,38 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
   <p><a href="https://colab.research.google.com/github/jjcrofts77/TMB-MATH34041/blob/main/content/notebooks/Chapter0/PythonBasics.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a></p>
 <section class="tex2jax_ignore mathjax_ignore" id="basics-in-python">
-<h1>0.1 Basics in Python<a class="headerlink" href="#basics-in-python" title="Permalink to this heading">#</a></h1>
+<h1>0.1 Basics in Python<a class="headerlink" href="#basics-in-python" title="Link to this heading">#</a></h1>
 <p>This section aims to cover simple, core programming concepts in Python.</p>
 <section id="installing-python-and-add-ons">
-<h2>Installing Python and add-ons<a class="headerlink" href="#installing-python-and-add-ons" title="Permalink to this heading">#</a></h2>
+<h2>Installing Python and add-ons<a class="headerlink" href="#installing-python-and-add-ons" title="Link to this heading">#</a></h2>
 <p>If you wish to install Python on your own computer it is advisable to use an integrated system (IS) to avoid compatability issues. For this course the recommended IS is <a class="reference external" href="https://www.anaconda.com/">Anaconda</a>, which is free to use and ships with <a class="reference external" href="https://www.spyder-ide.org/">Spyder</a> a scientific Python development environment (see <a class="reference internal" href="#figspyderide3"><span class="std std-numref">Fig. 1</span></a> for an example of the Spyder environment).</p>
 <figure class="align-default" id="figspyderide3">
-<a class="reference internal image-reference" href="../../../_images/SpyderIDEExample.png"><img alt="../../../_images/SpyderIDEExample.png" src="../../../_images/SpyderIDEExample.png" style="height: 450px;" /></a>
+<a class="reference internal image-reference" href="../../../_images/SpyderIDEExample.png"><img alt="Screenshot of the Spyder IDE with three labelled panes: the Editor Window (left) holding a short script, the Object Window (top right) listing the file Hello.py, and the Console (bottom right) showing the script's output." src="../../../_images/SpyderIDEExample.png" style="height: 450px;" />
+</a>
 <figcaption>
-<p><span class="caption-number">Fig. 1 </span><span class="caption-text">Illustration of a Python script as seen in the Anaconda Spyder IDE</span><a class="headerlink" href="#figspyderide3" title="Permalink to this image">#</a></p>
+<p><span class="caption-number">Fig. 1 </span><span class="caption-text">Illustration of a Python script as seen in the Anaconda Spyder IDE</span><a class="headerlink" href="#figspyderide3" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
+<div class="dropdown admonition">
+<p class="admonition-title">Text description of the figure</p>
+<p>Window title: Spyder (Python 3.9). Editor tab <a class="reference external" href="http://Hello.py">Hello.py</a> (another tab, <a class="reference external" href="http://OtherTests.py">OtherTests.py</a>, is also open) contains three lines: line 1: #!/usr/bin/env ipython; line 2: # print a simple string; line 3: print, with the string First Python programme… in double quotes, followed by a semicolon. Object Window (Files tab) lists <a class="reference external" href="http://Hello.py">Hello.py</a>, modified 22/09/2022 17:07. Console 1/A shows: In [42]: runfile(‘C:/Users/phy3croftj/Dropbox/teaching/2022-23/Modules/TMB/PythonCode/Hello.py’, wdir=’C:/Users/phy3croftj/Dropbox/teaching/2022-23/Modules/TMB/PythonCode’) then the output First Python programme… then the prompt In [43]:</p>
+</div>
 <p>Once installed, you can launch Spyder through the Anaconda Navigator, which can be found under the list of programs prompted by opening Windows Start menu.</p>
-<p>The IDE consists of an Editor Window, an Object Inspector Window and The Console. The Editor Window is where we write our Python scripts; the Object Inspector is where we browse files, explore variables in the workspace and visualise plots; whilst the Console is where we access the iPython shell and see the results of our scripts.</p>
+<p>The IDE consists of an Editor Window, an Object Window and the Console. The Editor Window is where we write our Python scripts; the Object Window is where we browse files, explore variables in the workspace and visualise plots; whilst the Console is where we access the iPython shell and see the results of our scripts.</p>
 <p>To create a Python script we enter commands into the editor, save our progam and run it by clicking on the green triangle in the upper-lefthand corner of the IDE; the results will displayed in the Python console in the lower-righthand pane of the IDE. (Again, see <a class="reference internal" href="#figspyderide3"><span class="std std-numref">Fig. 1</span></a>)</p>
 </section>
 <section id="google-colab">
-<h2>Google Colab<a class="headerlink" href="#google-colab" title="Permalink to this heading">#</a></h2>
+<h2>Google Colab<a class="headerlink" href="#google-colab" title="Link to this heading">#</a></h2>
 <p>Google Colab, or Colaboratory, is a free Jupyter notebook environment that runs in the cloud. It allows you to write and execute Python code, as well as other programming languages, in a web browser. Colab notebooks are a great way to combine code, text, and images in a single document. This makes it easy to document your work and share it with others.</p>
 <p>Colab has two types of cells: text and code. Text cells are formatted using a simple markup language called Markdown.</p>
 <p>See the following link for a brief description of the <a class="reference external" href="https://colab.research.google.com/notebooks/markdown_guide.ipynb#scrollTo=Lhfnlq1Surtk">Google Colab Markdown</a> langauge.</p>
 </section>
 <section id="python-as-a-calculator">
-<h2>Python as a calculator<a class="headerlink" href="#python-as-a-calculator" title="Permalink to this heading">#</a></h2>
+<h2>Python as a calculator<a class="headerlink" href="#python-as-a-calculator" title="Link to this heading">#</a></h2>
 <p>Python can be used as a calculator to perform basic and advanced arithmetic operations. Here are some examples of how to use Python as a calculator:</p>
 <p><strong>Basic arithmetic operations:</strong> Python can be used to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. For example, the following code would add two numbers and print the result:</p>
 <div class="cell docutils container">
@@ -441,7 +496,7 @@ document.write(`
 <p><strong>Advanced arithmetic operations:</strong> Python can also be used to perform more advanced arithmetic operations such as exponentiation, logarithms, and trigonometric functions. For example, the following code would calculate the square root of a number and print the result:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">math</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
 
 <span class="n">number</span> <span class="o">=</span> <span class="mi">16</span>
 
@@ -458,7 +513,7 @@ document.write(`
 <p>In the above we have imported the Python math module which contains the standard mathematical functions (<em>e.g.</em> <span class="math notranslate nohighlight">\(\cos, \sin, \exp, \sinh, \cosh\)</span> <em>etc.</em>).</p>
 </section>
 <section id="basic-programming-in-python">
-<h2>Basic programming in Python<a class="headerlink" href="#basic-programming-in-python" title="Permalink to this heading">#</a></h2>
+<h2>Basic programming in Python<a class="headerlink" href="#basic-programming-in-python" title="Link to this heading">#</a></h2>
 <p>In this section we shall see how Python can be used to write simple Python programs. We shall focus on three programming structures:</p>
 <ol class="arabic simple">
 <li><p>defining functions</p></li>
@@ -467,16 +522,16 @@ document.write(`
 </ol>
 <p>We have seen versions of these structures when learning Matlab in Years 1 and 2.</p>
 <section id="defining-functions">
-<h3>Defining functions<a class="headerlink" href="#defining-functions" title="Permalink to this heading">#</a></h3>
+<h3>Defining functions<a class="headerlink" href="#defining-functions" title="Link to this heading">#</a></h3>
 <p>Below I have written a function for converting degrees Celsius to Kelvin.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># A function to convert degrees Celsius to Kelvin</span>
 
-<span class="k">def</span> <span class="nf">C2K</span><span class="p">():</span>
-  <span class="n">C</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Enter temperature in degrees Celsius: &#39;</span><span class="p">))</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">C2K</span><span class="p">():</span>
+  <span class="n">C</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">'Enter temperature in degrees Celsius: '</span><span class="p">))</span>
   <span class="n">K</span> <span class="o">=</span> <span class="n">C</span> <span class="o">+</span> <span class="mf">273.15</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Temperature in Kelvin is </span><span class="si">{}</span><span class="s1"> K&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">K</span><span class="p">))</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'Temperature in Kelvin is </span><span class="si">{}</span><span class="s1"> K'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">K</span><span class="p">))</span>
 
 <span class="c1"># run the function</span>
 <span class="n">C2K</span><span class="p">()</span>
@@ -499,7 +554,7 @@ Temperature in Kelvin is 298.15 K
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># The logistic equation - save as f_mu.py</span>
 
-<span class="k">def</span> <span class="nf">f_mu</span><span class="p">(</span><span class="n">mu</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">f_mu</span><span class="p">(</span><span class="n">mu</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
   <span class="k">return</span> <span class="n">mu</span><span class="o">*</span><span class="n">x</span><span class="o">*</span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="n">x</span><span class="p">)</span>
 
 <span class="c1"># run the function for a given input</span>
@@ -507,7 +562,7 @@ Temperature in Kelvin is 298.15 K
 <span class="n">fm</span> <span class="o">=</span> <span class="n">f_mu</span><span class="p">(</span><span class="n">mu</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
 
 <span class="c1"># print result</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;fm = </span><span class="si">{}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">fm</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'fm = </span><span class="si">{}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">fm</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -519,7 +574,7 @@ Temperature in Kelvin is 298.15 K
 </div>
 </section>
 <section id="using-loops">
-<h3>Using loops<a class="headerlink" href="#using-loops" title="Permalink to this heading">#</a></h3>
+<h3>Using loops<a class="headerlink" href="#using-loops" title="Link to this heading">#</a></h3>
 <p>The following examples illustrate how for and while loops can be used to speed up repetitive tasks.</p>
 <p>Let us write a program that lists the first <span class="math notranslate nohighlight">\(n\)</span> terms of the Fibonacci sequence</p>
 <div class="math notranslate nohighlight">
@@ -530,7 +585,7 @@ x_{k+2} = x_{k+1}+x_k: \quad x_0 = 0,~~ x_1 = 1
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># A function to list the first n terms of the Fibonacci sequence</span>
 
-<span class="k">def</span> <span class="nf">fibonacci</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">fibonacci</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
   <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span>
   <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
   <span class="nb">print</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
@@ -591,13 +646,13 @@ x_{20} = \frac{\phi^{20}-\psi^{20}}{\sqrt{5}} = 4181
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># A function to sum the first n natural numbers</span>
 
-<span class="k">def</span> <span class="nf">sum_n</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">sum_n</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
   <span class="nb">sum</span> <span class="o">=</span> <span class="mi">0</span>
   <span class="n">i</span> <span class="o">=</span> <span class="mi">1</span>
   <span class="k">while</span> <span class="n">i</span> <span class="o">&lt;=</span> <span class="n">n</span><span class="p">:</span>
     <span class="nb">sum</span> <span class="o">+=</span> <span class="n">i</span>
     <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>   <span class="c1"># increment counter</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The sum is&#39;</span><span class="p">,</span> <span class="nb">sum</span><span class="p">)</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'The sum is'</span><span class="p">,</span> <span class="nb">sum</span><span class="p">)</span>
 
 <span class="c1"># run function</span>
 <span class="n">sum_n</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
@@ -618,23 +673,23 @@ x_{20} = \frac{\phi^{20}-\psi^{20}}{\sqrt{5}} = 4181
 <p>as expected.</p>
 </section>
 <section id="conditional-statements-using-if-elif-else">
-<h3>Conditional statements using if, elif, else<a class="headerlink" href="#conditional-statements-using-if-elif-else" title="Permalink to this heading">#</a></h3>
+<h3>Conditional statements using if, elif, else<a class="headerlink" href="#conditional-statements-using-if-elif-else" title="Link to this heading">#</a></h3>
 <p>Lets write a program that returns a students grade for the Maths Bio coursework given a score out of 100.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># A program to grade the Topics in Mathematical Biology coursework</span>
 
-<span class="k">def</span> <span class="nf">grade</span><span class="p">(</span><span class="n">score</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">grade</span><span class="p">(</span><span class="n">score</span><span class="p">):</span>
   <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mf">92.5</span><span class="p">:</span>
-    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">&#39;1EXC&#39;</span>
+    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">'1EXC'</span>
   <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mf">84.5</span><span class="p">:</span>
-    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">&#39;1HIGH&#39;</span>
+    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">'1HIGH'</span>
   <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mf">77.5</span><span class="p">:</span>
-    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">&#39;1MID&#39;</span>
+    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">'1MID'</span>
   <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mf">69.5</span><span class="p">:</span>
-    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">&#39;1LOW&#39;</span>
+    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">'1LOW'</span>
   <span class="k">else</span><span class="p">:</span>
-    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">&#39;Fail&#39;</span>
+    <span class="n">GBA</span> <span class="o">=</span> <span class="s1">'Fail'</span>
   <span class="k">return</span> <span class="n">GBA</span>
 
 <span class="c1"># run the function</span>
@@ -643,7 +698,7 @@ x_{20} = \frac{\phi^{20}-\psi^{20}}{\sqrt{5}} = 4181
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;1EXC&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'1EXC'
 </pre></div>
 </div>
 </div>
@@ -653,28 +708,28 @@ x_{20} = \frac{\phi^{20}-\psi^{20}}{\sqrt{5}} = 4181
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Guess the number</span>
 
-<span class="kn">import</span> <span class="nn">random</span> <span class="c1"># Import the random number module</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">random</span> <span class="c1"># Import the random number module</span>
 
 <span class="n">num_guesses</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Hi! What is your name? &#39;</span><span class="p">)</span>
+<span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">'Hi! What is your name? '</span><span class="p">)</span>
 <span class="n">number</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span> <span class="c1"># a random number between 1 and 20</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Welcome, </span><span class="si">{}</span><span class="s1">! I am thinking of an integer between 1 and 20.&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Welcome, </span><span class="si">{}</span><span class="s1">! I am thinking of an integer between 1 and 20.'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="p">))</span>
 
 <span class="k">while</span> <span class="n">num_guesses</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">:</span>
-  <span class="n">guess</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Take a guess and type the integer &#39;</span><span class="p">))</span>
+  <span class="n">guess</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">'Take a guess and type the integer '</span><span class="p">))</span>
   <span class="n">num_guesses</span> <span class="o">+=</span> <span class="mi">1</span>
 
   <span class="k">if</span> <span class="n">guess</span> <span class="o">&lt;</span> <span class="n">number</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Your guess is too low&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Your guess is too low'</span><span class="p">)</span>
   <span class="k">if</span> <span class="n">guess</span> <span class="o">&gt;</span> <span class="n">number</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Your guess is too high&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Your guess is too high'</span><span class="p">)</span>
   <span class="k">if</span> <span class="n">guess</span> <span class="o">==</span> <span class="n">number</span><span class="p">:</span>
     <span class="k">break</span>
 
 <span class="k">if</span> <span class="n">guess</span> <span class="o">==</span> <span class="n">number</span><span class="p">:</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Damn </span><span class="si">{}</span><span class="s1">, you win! You guessed the correct number in </span><span class="si">{}</span><span class="s1"> guesses&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">num_guesses</span><span class="p">))</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'Damn </span><span class="si">{}</span><span class="s1">, you win! You guessed the correct number in </span><span class="si">{}</span><span class="s1"> guesses'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">num_guesses</span><span class="p">))</span>
 <span class="k">else</span><span class="p">:</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;You lose! The number I was thinking of was </span><span class="si">{}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">number</span><span class="p">))</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'You lose! The number I was thinking of was </span><span class="si">{}</span><span class="s1">'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">number</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -701,19 +756,19 @@ You lose! The number I was thinking of was 3
 <p>In the above program we have imported a module in order to access functions for simulating random numbers. In order to use Python to study networks we are going to have to import other modules and libraries as will be demonstrated in the sections to follow.</p>
 </section>
 <section id="useful-data-types">
-<h3>Useful data types<a class="headerlink" href="#useful-data-types" title="Permalink to this heading">#</a></h3>
+<h3>Useful data types<a class="headerlink" href="#useful-data-types" title="Link to this heading">#</a></h3>
 <section id="lists">
-<h4><strong>Lists</strong><a class="headerlink" href="#lists" title="Permalink to this heading">#</a></h4>
+<h4><strong>Lists</strong><a class="headerlink" href="#lists" title="Link to this heading">#</a></h4>
 <p>A Python <em>list</em> is an <em>ordered</em>, <em>mutable</em> collection of non-unique items. Since a list is ordered we can call entries of the list by their index.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># list example</span>
 
-<span class="n">student_names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Ruth&#39;</span><span class="p">,</span><span class="s1">&#39;Theo&#39;</span><span class="p">,</span><span class="s1">&#39;Benjamin&#39;</span><span class="p">,</span><span class="s1">&#39;Vindula&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The second student in the list is &#39;</span> <span class="o">+</span> <span class="n">student_names</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="s1">&#39; and the last is &#39;</span> <span class="o">+</span> <span class="n">student_names</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="n">student_names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Ruth'</span><span class="p">,</span><span class="s1">'Theo'</span><span class="p">,</span><span class="s1">'Benjamin'</span><span class="p">,</span><span class="s1">'Vindula'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'The second student in the list is '</span> <span class="o">+</span> <span class="n">student_names</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="s1">' and the last is '</span> <span class="o">+</span> <span class="n">student_names</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="c1"># slice a list</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Slice a list as follows:</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Slice a list as follows:</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">student_names</span><span class="p">[</span><span class="mi">2</span><span class="p">:</span><span class="mi">4</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -723,7 +778,7 @@ You lose! The number I was thinking of was 3
 
 Slice a list as follows:
 
-[&#39;Benjamin&#39;, &#39;Vindula&#39;]
+['Benjamin', 'Vindula']
 </pre></div>
 </div>
 </div>
@@ -732,22 +787,22 @@ Slice a list as follows:
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># I forgot to add Sam to the list :)</span>
-<span class="n">student_names</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">&#39;Sam&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Students enrolled on MATH34041/44041 in 2023/24 academic year:</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="n">student_names</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">'Sam'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Students enrolled on MATH34041/44041 in 2023/24 academic year:</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">student_names</span><span class="p">)</span>
 
 
 <span class="c1"># say a warm welcome to all students on the course (loop through list)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1"> A warm welcome to all students on the course this year! </span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1"> A warm welcome to all students on the course this year! </span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">student_name</span> <span class="ow">in</span> <span class="n">student_names</span><span class="p">:</span>
-  <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Hello &#39;</span> <span class="o">+</span> <span class="n">student_name</span> <span class="o">+</span> <span class="s1">&#39;!&#39;</span><span class="p">)</span>
+  <span class="nb">print</span><span class="p">(</span><span class="s1">'Hello '</span> <span class="o">+</span> <span class="n">student_name</span> <span class="o">+</span> <span class="s1">'!'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Students enrolled on MATH34041/44041 in 2023/24 academic year:
 
-[&#39;Ruth&#39;, &#39;Theo&#39;, &#39;Benjamin&#39;, &#39;Vindula&#39;, &#39;Sam&#39;]
+['Ruth', 'Theo', 'Benjamin', 'Vindula', 'Sam']
 
  A warm welcome to all students on the course this year! 
 
@@ -762,19 +817,19 @@ Hello Sam!
 </div>
 </section>
 <section id="tuples">
-<h4><strong>Tuples</strong><a class="headerlink" href="#tuples" title="Permalink to this heading">#</a></h4>
+<h4><strong>Tuples</strong><a class="headerlink" href="#tuples" title="Link to this heading">#</a></h4>
 <p><em>Tuples</em> are similar to lists. They are also ordered collections of non-unique items. The key difference being that they are <em>immutable</em>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># tuple example</span>
 
-<span class="n">student_grade</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;Theo&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;21HIGH&#39;</span><span class="p">)</span>
+<span class="n">student_grade</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Theo'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'21HIGH'</span><span class="p">)</span>
 <span class="n">student_grade</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;Theo&#39;, &#39;Topics in Mathematical Biology&#39;, &#39;21HIGH&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>('Theo', 'Topics in Mathematical Biology', '21HIGH')
 </pre></div>
 </div>
 </div>
@@ -782,7 +837,7 @@ Hello Sam!
 <p>Since they are immutable, calling the student_grade.append() command would return an error.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">student_grade</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">&#39;N0925938&#39;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">student_grade</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">'N0925938'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -790,9 +845,9 @@ Hello Sam!
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">AttributeError</span><span class="g g-Whitespace">                            </span>Traceback (most recent call last)
 <span class="nn">&lt;ipython-input-75-0126c40f3e35&gt;</span> in <span class="ni">&lt;cell line: 1&gt;</span><span class="nt">()</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">student_grade</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">&#39;N0925938&#39;</span><span class="p">)</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">student_grade</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="s1">'N0925938'</span><span class="p">)</span>
 
-<span class="ne">AttributeError</span>: &#39;tuple&#39; object has no attribute &#39;append&#39;
+<span class="ne">AttributeError</span>: 'tuple' object has no attribute 'append'
 </pre></div>
 </div>
 </div>
@@ -802,9 +857,9 @@ Hello Sam!
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">student_name</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span> <span class="n">grade</span> <span class="o">=</span> <span class="n">student_grade</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Name: &#39;</span> <span class="o">+</span> <span class="n">student_name</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Course: &#39;</span> <span class="o">+</span> <span class="n">subject</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Grade: &#39;</span> <span class="o">+</span> <span class="n">grade</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Name: '</span> <span class="o">+</span> <span class="n">student_name</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Course: '</span> <span class="o">+</span> <span class="n">subject</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Grade: '</span> <span class="o">+</span> <span class="n">grade</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -822,18 +877,18 @@ Grade: 21HIGH
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># THIS IS A TRUE TUPLE. The events depicted in this tuple took place in Nottingham in 2024. At the request of the students,</span>
 <span class="c1"># the marks have been changed. Out of respect for the dead, the rest has been told exactly as it occurred.</span>
 <span class="n">student_grades</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">(</span><span class="s1">&#39;Ruth&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;1LOW&#39;</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">&#39;Theo&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;21HIGH&#39;</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">&#39;Benjamin&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;1MID&#39;</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">&#39;Vindula&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;21HIGH&#39;</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">&#39;Sam&#39;</span><span class="p">,</span> <span class="s1">&#39;Topics in Mathematical Biology&#39;</span><span class="p">,</span> <span class="s1">&#39;22MID&#39;</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Ruth'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'1LOW'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Theo'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'21HIGH'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Benjamin'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'1MID'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Vindula'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'21HIGH'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Sam'</span><span class="p">,</span> <span class="s1">'Topics in Mathematical Biology'</span><span class="p">,</span> <span class="s1">'22MID'</span><span class="p">),</span>
 <span class="p">]</span>
 
 <span class="k">for</span> <span class="n">student_name</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span> <span class="n">grade</span> <span class="ow">in</span> <span class="n">student_grades</span><span class="p">:</span>
-  <span class="k">if</span> <span class="n">grade</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">&#39;1&#39;</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Congratulations&#39;</span><span class="p">,</span> <span class="n">student_name</span><span class="p">,</span>
-          <span class="s1">&#39;on getting a&#39;</span><span class="p">,</span><span class="n">grade</span><span class="p">,</span>
-          <span class="s1">&#39;in&#39;</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+  <span class="k">if</span> <span class="n">grade</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'1'</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Congratulations'</span><span class="p">,</span> <span class="n">student_name</span><span class="p">,</span>
+          <span class="s1">'on getting a'</span><span class="p">,</span><span class="n">grade</span><span class="p">,</span>
+          <span class="s1">'in'</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -847,24 +902,24 @@ Congratulations Benjamin on getting a 1MID in Topics in Mathematical Biology
 </div>
 </section>
 <section id="dictionaries">
-<h4><strong>Dictionaries</strong><a class="headerlink" href="#dictionaries" title="Permalink to this heading">#</a></h4>
+<h4><strong>Dictionaries</strong><a class="headerlink" href="#dictionaries" title="Link to this heading">#</a></h4>
 <p>The last type of collection we consider is the <em>dictionary</em> which is an <em>unordered</em>, <em>mutable</em> collection of <em>unique</em> items. Below we give a very simple example.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># dictionary example</span>
 <span class="n">foreign_langauges</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;Ruth&#39;</span><span class="p">:</span> <span class="s1">&#39;Spanish&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;Theo&#39;</span><span class="p">:</span> <span class="s1">&#39;English&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;Vindula&#39;</span><span class="p">:</span> <span class="s1">&#39;Italian&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;Sam&#39;</span><span class="p">:</span> <span class="s1">&#39;French&#39;</span><span class="p">,</span>
+    <span class="s1">'Ruth'</span><span class="p">:</span> <span class="s1">'Spanish'</span><span class="p">,</span>
+    <span class="s1">'Theo'</span><span class="p">:</span> <span class="s1">'English'</span><span class="p">,</span>
+    <span class="s1">'Vindula'</span><span class="p">:</span> <span class="s1">'Italian'</span><span class="p">,</span>
+    <span class="s1">'Sam'</span><span class="p">:</span> <span class="s1">'French'</span><span class="p">,</span>
 <span class="p">}</span>
 
-<span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">&#39;Sam&#39;</span><span class="p">]</span>
+<span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">'Sam'</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;French&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'French'
 </pre></div>
 </div>
 </div>
@@ -872,7 +927,7 @@ Congratulations Benjamin on getting a 1MID in Topics in Mathematical Biology
 <p>We can check whether a particular <em>key</em> (names in our example) is in a dictionary.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;Martin&#39;</span> <span class="ow">in</span> <span class="n">foreign_langauges</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="s1">'Martin'</span> <span class="ow">in</span> <span class="n">foreign_langauges</span>
 </pre></div>
 </div>
 </div>
@@ -884,7 +939,7 @@ Congratulations Benjamin on getting a 1MID in Topics in Mathematical Biology
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;Theo&#39;</span> <span class="ow">in</span> <span class="n">foreign_langauges</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="s1">'Theo'</span> <span class="ow">in</span> <span class="n">foreign_langauges</span>
 </pre></div>
 </div>
 </div>
@@ -897,22 +952,22 @@ Congratulations Benjamin on getting a 1MID in Topics in Mathematical Biology
 <p>We can add, delete and change entries in the dictionary.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">&#39;Martin&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;Klingon&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Lets add Martin and his preferred langauge: &#39;</span><span class="p">,</span> <span class="n">foreign_langauges</span><span class="p">,</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">'Martin'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'Klingon'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Lets add Martin and his preferred langauge: '</span><span class="p">,</span> <span class="n">foreign_langauges</span><span class="p">,</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="c1"># add Benjamin since he is missing from the list</span>
-<span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">&#39;Benjamin&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;French&#39;</span>
+<span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">'Benjamin'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'French'</span>
 
 <span class="c1"># and lets remove Martin :)</span>
-<span class="k">del</span> <span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">&#39;Martin&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Updated and corrected list:&#39;</span><span class="p">,</span> <span class="n">foreign_langauges</span><span class="p">)</span>
+<span class="k">del</span> <span class="n">foreign_langauges</span><span class="p">[</span><span class="s1">'Martin'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Updated and corrected list:'</span><span class="p">,</span> <span class="n">foreign_langauges</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Lets add Martin and his preferred langauge:  {&#39;Ruth&#39;: &#39;Spanish&#39;, &#39;Theo&#39;: &#39;English&#39;, &#39;Vindula&#39;: &#39;Italian&#39;, &#39;Sam&#39;: &#39;French&#39;, &#39;Martin&#39;: &#39;Klingon&#39;} 
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Lets add Martin and his preferred langauge:  {'Ruth': 'Spanish', 'Theo': 'English', 'Vindula': 'Italian', 'Sam': 'French', 'Martin': 'Klingon'} 
 
-Updated and corrected list: {&#39;Ruth&#39;: &#39;Spanish&#39;, &#39;Theo&#39;: &#39;English&#39;, &#39;Vindula&#39;: &#39;Italian&#39;, &#39;Sam&#39;: &#39;French&#39;, &#39;Benjamin&#39;: &#39;French&#39;}
+Updated and corrected list: {'Ruth': 'Spanish', 'Theo': 'English', 'Vindula': 'Italian', 'Sam': 'French', 'Benjamin': 'French'}
 </pre></div>
 </div>
 </div>
@@ -935,7 +990,7 @@ Updated and corrected list: {&#39;Ruth&#39;: &#39;Spanish&#39;, &#39;Theo&#39;: 
         },
         kernelOptions: {
             name: "python3",
-            path: "./content\notebooks\Chapter0"
+            path: "./content/notebooks/Chapter0"
         },
         predefinedOutput: true
     }
@@ -949,7 +1004,7 @@ Updated and corrected list: {&#39;Ruth&#39;: &#39;Spanish&#39;, &#39;Theo&#39;: 
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="left-prev"
@@ -977,14 +1032,17 @@ Updated and corrected list: {&#39;Ruth&#39;: &#39;Spanish&#39;, &#39;Theo&#39;: 
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#installing-python-and-add-ons">Installing Python and add-ons</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab">Google Colab</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-as-a-calculator">Python as a calculator</a></li>
@@ -1048,8 +1106,8 @@ By Jonathan J Crofts
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../../_static/scripts/bootstrap.js?digest=5b4479735964841361fd"></script>
-<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
