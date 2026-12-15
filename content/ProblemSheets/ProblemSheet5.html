@@ -40,7 +40,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../_static/myfonts.css?v=fb5a47b2" />
-    <link rel="stylesheet" type="text/css" href="../../_static/figure-description.css?v=f6ff7d14" />
+    <link rel="stylesheet" type="text/css" href="../../_static/figure-description.css?v=b0befbeb" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -482,10 +482,10 @@
 <p><span class="caption-number">Fig. 24 </span><span class="caption-text">Undirected network on <span class="math notranslate nohighlight">\(n=12\)</span> nodes</span><a class="headerlink" href="#ps5modularityexample" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<details class="figure-description">
-<summary>Figure description</summary>
+<div class="figure-description visually-hidden">
+<p>Figure description:</p>
 <p>Undirected network, nodes 1–12, 18 edges: 1–2, 1–9, 1–11, 1–12, 2–3, 2–10, 3–4, 3–5, 3–8, 4–5, 5–6, 5–8, 6–7, 6–8, 7–8, 8–9, 9–10, 10–11.</p>
-</details>
+</div>
 <ol class="arabic simple" start="4">
 <li><p>Compute modularity scores <span class="math notranslate nohighlight">\(Q\)</span> for the network in <a class="reference internal" href="#ps5modularityexample"><span class="std std-numref">Fig. 24</span></a> for the following partitions</p></li>
 </ol>
@@ -592,10 +592,10 @@ that appear in the equation below.</p>
 <p><span class="caption-number">Fig. 25 </span><span class="caption-text">Two complete networks <span class="math notranslate nohighlight">\(K_4\)</span> joined through node 5</span><a class="headerlink" href="#ps5q7" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-  <details class="figure-description">
-  <summary>Figure description</summary>
+  <div class="figure-description visually-hidden">
+  <p>Figure description:</p>
 <p>Undirected network, nodes 1–9, 14 edges. Nodes 1, 2, 3, 4 are all joined to each other (1–2, 1–3, 1–4, 2–3, 2–4, 3–4), and so are nodes 6, 7, 8, 9 (6–7, 6–8, 6–9, 7–8, 7–9, 8–9). Node 5 is joined only to node 4 and node 6 (edges 4–5 and 5–6).</p>
-  </details>
+  </div>
 <p>(b) Compute the degree and the betweenness centrality of every node of the network in <a class="reference internal" href="#ps5q7"><span class="std std-numref">Fig. 25</span></a>. Which node has the highest betweenness, and how does that compare with its degree?</p>
 <p>(c) In the code box below, check your answers to (a) for <span class="math notranslate nohighlight">\(n=10\)</span> (<code class="docutils literal notranslate"><span class="pre">nx.path_graph()</span></code>) and to (b), using <code class="docutils literal notranslate"><span class="pre">nx.betweenness_centrality(net,</span> <span class="pre">normalized=False)</span></code>. Explain why the values that <em>NetworkX</em> returns are half of yours.</p>
 <p>(d) Suppose that the network in <a class="reference internal" href="#ps5q7"><span class="std std-numref">Fig. 25</span></a> were a protein interaction network. In one or two sentences, explain why removing protein 5 could matter more than its degree suggests.</p>
