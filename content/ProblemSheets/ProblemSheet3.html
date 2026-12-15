@@ -40,6 +40,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../_static/myfonts.css?v=fb5a47b2" />
+    <link rel="stylesheet" type="text/css" href="../../_static/figure-description.css?v=f6ff7d14" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -444,10 +445,10 @@
 <p><span class="caption-number">Fig. 22 </span><span class="caption-text">A 4-regular network on 8 nodes</span><a class="headerlink" href="#figq2" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<div class="dropdown admonition">
-<p class="admonition-title">Text description of the figure</p>
+  <details class="figure-description">
+  <summary>Figure description</summary>
 <p>Undirected network, nodes 1–8, 16 edges; ring of 8 nodes, each joined to its 2 nearest neighbours on each side. Edges: 1–2, 2–3, 3–4, 4–5, 5–6, 6–7, 7–8, 8–1 (the octagon), 1–3, 3–5, 5–7, 7–1 (a square on the odd nodes), 2–4, 4–6, 6–8, 8–2 (a square on the even nodes). Every node has degree 4.</p>
-</div>
+  </details>
 <p>(b) Create a .csv file containing either an edge list or an adjacency matrix representing the network in <a class="reference internal" href="#figq2"><span class="std std-numref">Fig. 22</span></a>. Use the <em>pandas</em> package to read in the data. Using <em>NetworkX</em> create a graph object from this data and use it to confirm your results.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -477,10 +478,10 @@
 <a class="reference internal image-reference" href="../../_images/PS3Q4.png"><img alt="Two families of networks built from triangles: (a) triangles joined at a single central node; (b) triangles that all share one common edge. In each, a dashed or dotted line shows that the number of triangles grows without limit." src="../../_images/PS3Q4.png" style="height: 250px;" />
 </a>
 </figure>
-<div class="dropdown admonition">
-<p class="admonition-title">Text description of the figure</p>
+  <details class="figure-description">
+  <summary>Figure description</summary>
 <p>(a) A network formed by joining triangles at a central node: one central node; the other nodes come in pairs, each pair joined to each other and both joined to the central node, so the triangles share only the central node. Three triangles (7 nodes, 9 edges) are drawn, and a dashed arc between two of the outer nodes indicates that further triangles continue. (b) A network formed of triangles all sharing a common edge: two nodes joined by one edge (the common edge), and a sequence of further nodes each joined to both of those two nodes and to nothing else. Three such nodes are drawn, with a dotted line between the second and third indicating that further nodes continue.</p>
-</div>
+  </details>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>In both figures dashed lines indicate that the number of triangles grows to infinity.</p>
@@ -492,10 +493,10 @@
 <a class="reference internal image-reference" href="../../_images/PS3Q5.png"><img alt="A 1-dimensional ring lattice of 21 nodes, numbered 1 to 21 around a circle, each joined only to its two immediate neighbours." src="../../_images/PS3Q5.png" style="height: 350px;" />
 </a>
 </figure>
-<div class="dropdown admonition">
-<p class="admonition-title">Text description of the figure</p>
+  <details class="figure-description">
+  <summary>Figure description</summary>
 <p>Ring (cycle) of 21 nodes, each joined to its nearest neighbour on each side: edges 1–2, 2–3, 3–4, …, 20–21 and 21–1, 21 edges in total. The edges are drawn as double-headed arrows, i.e. links in both directions.</p>
-</div>
+  </details>
 <p>(b) In the code box below, write a Python script to confirm your result.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -524,10 +525,10 @@
 <p><span class="caption-number">Fig. 23 </span><span class="caption-text">An example of a square lattice on <span class="math notranslate nohighlight">\(n=121\)</span> nodes</span><a class="headerlink" href="#figq6" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<div class="dropdown admonition">
-<p class="admonition-title">Text description of the figure</p>
+  <details class="figure-description">
+  <summary>Figure description</summary>
 <p>Square lattice, 11 rows by 11 columns (121 nodes). Each node is joined to the adjacent nodes in its row and column only (no diagonals, no wrap-around), so interior nodes have degree 4, edge nodes degree 3 and the four corner nodes degree 2. There are 220 edges.</p>
-</div>
+  </details>
 <p>(b) Create an instance of each of the above networks on <span class="math notranslate nohighlight">\(n=121\)</span> nodes and use <em>NetworkX</em> to plot the networks in a 2 by 2 subplot. For each network, include a title consisting of the name of the network (e.g. star network), the size <span class="math notranslate nohighlight">\(n\)</span> of the network, and the diameter <span class="math notranslate nohighlight">\(D\)</span> of the network.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">

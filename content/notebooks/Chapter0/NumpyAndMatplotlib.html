@@ -40,6 +40,7 @@
     <link rel="stylesheet" type="text/css" href="../../../_static/tabs.css?v=4c969af8" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../_static/myfonts.css?v=fb5a47b2" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/figure-description.css?v=f6ff7d14" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -1166,15 +1167,14 @@ A = \begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}.
     </video>
 </div></div>
 </div>
-<div class="dropdown admonition">
-<p class="admonition-title">Text description of the video</p>
+<details class="figure-description">
+<summary>Video description</summary>
 <p>The video is silent and lasts 20 seconds; it shows the solution from <span class="math notranslate nohighlight">\(t=0\)</span> to <span class="math notranslate nohighlight">\(t=50\)</span>. There are two panels side by side, titled “epsilon = 0.0” (left) and “epsilon = 1.0” (right). Each shows a black unit circle with two markers on it: a blue circle for <span class="math notranslate nohighlight">\(\theta_1\)</span> and an orange square for <span class="math notranslate nohighlight">\(\theta_2\)</span>. Each marker is plotted at <span class="math notranslate nohighlight">\((\sin\theta_k, \cos\theta_k)\)</span>, so the markers move clockwise. Both panels start from the same random phases: blue at about 5 o’clock and orange at about 9 o’clock.</p>
 <ul class="simple">
 <li><p><strong>Left, <span class="math notranslate nohighlight">\(\epsilon=0\)</span> (uncoupled).</strong> Each marker moves at its own natural frequency. Blue goes round about 8 times and orange about 12 times, so orange laps blue 4 times and the gap between them never settles.</p></li>
 <li><p><strong>Right, <span class="math notranslate nohighlight">\(\epsilon=1\)</span> (coupled).</strong> Within the first second the two markers draw together. From then on they travel round as a pair, about 10 times in all, with orange always a small fixed distance ahead of blue: a phase difference of about <span class="math notranslate nohighlight">\(0.25\)</span> radians (<span class="math notranslate nohighlight">\(14^\circ\)</span>).</p></li>
 </ul>
-</div>
-<p>Running the code in the previous four code blocks (in Google Colab, say) gives the above video. We see that  the uncoupled oscillators wander around the unit circle (<em>i.e.</em> oscillate) at their natural frequencies, whilst the coupled oscillators become entrained, or at least phase locked depending upon the parameter values chosen.</p>
+</details><p>Running the code in the previous four code blocks (in Google Colab, say) gives the above video. We see that  the uncoupled oscillators wander around the unit circle (<em>i.e.</em> oscillate) at their natural frequencies, whilst the coupled oscillators become entrained, or at least phase locked depending upon the parameter values chosen.</p>
 <p>For an interesting introductory talk on synchonisation in biological systems and beyond see the <a class="reference external" href="https://www.ted.com/talks/steven_strogatz_the_science_of_sync?language=en">TED talk by Steven Strogatz</a>.</p>
 </section>
 </section>
