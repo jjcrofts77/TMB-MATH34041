@@ -143,3 +143,6 @@ kernelspec:
 
 # Jupyter Book version - DO NOT CHANGE THIS. It is generated when a new book is created
 jupyter_book_version: "0.6.4"
+
+# Build only the pages listed in _toc.yml (keeps README.md and stray notebooks out of the book)
+only_build_toc_files: true

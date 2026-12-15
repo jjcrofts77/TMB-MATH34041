@@ -1,69 +1,43 @@
-<!-- #region -->
-# Topics in Mathematical Biology MATH34041
+# Topics in Mathematical Biology (MATH34041): Networks in Biology
 
-# Part II Network Science
+Source for the Jupyter book for Part II of the NTU module **Topics in Mathematical Biology**: notes, seminar notebooks, problem sheets and coursework on network science in biology.
 
-# Course Overview
+- **Read the book:** <https://jjcrofts77.github.io/TMB-MATH34041/>
+- **Lecture slides:** <https://jjcrofts77.github.io/TMBSlides/>
 
-This Jupyterbook provides the course notes for the second half of Topics in Mathematical Biology
+The book's home page, with the full contents, is [`intro.md`](intro.md). The page order is set in [`_toc.yml`](_toc.yml).
 
-### Chapter 0 Network analysis in Python
-   - Basics in Python
-   - Introduction to the NumPy and Matplotlib libraries
-   - Introduction to the NetworkX Package
-   - Example network analysis
+## Repository layout
 
-### Chapter 1 Introduction and basic concepts
-   - What are networks?
-   - Basic Statistics
-   - Degree, strength and their distributions
-   - Traversing a network: walks and paths
-   - Network clustering   
-   - Spectral properties of networks
-   - Further reading
+| Path | What it holds |
+|---|---|
+| `content/notebooks/Chapter0` to `Chapter4` | the chapters (Jupyter notebooks) |
+| `content/ProblemSheets/` | Problem Sheets 1–6 |
+| `content/coursework/` | coursework specification and the *C. elegans* data |
+| `content/Data/` | network data sets used in the notebooks and for projects |
+| `content/images/` | figures |
+| `_static/` | files served as they are (PDFs, video, CSS) |
 
-### Chapter 2 Network models
-   - Random graphs
-   - Small-worlds
-   - Toy models of network growth
-   - Further reading
+## Building and publishing
 
-### Chapter 3 Additional summary statistics and useful concepts
-   - Centrality measures
-   - Community detection
-   - Further reading
+The book uses [Jupyter Book](https://jupyterbook.org) 1.x:
 
-### Chapter 4 Complex networks in biology
-   - Network neuroscience
-   - Molecular networks
-   - Disease networks
-   
-------
-## Problem sheets and solutions
-   - Problem sheet 1: Introduction to networks
-   - Problem sheet 2: The mathematics of networks
-   - Problem sheet 3: Basic network measures
-   - Problem sheet 4: Network models
-   - Problem sheet 5: Revealing network structure: centrality and modularity
+```
+pip install "jupyter-book<2" sphinx-proof sphinx-inline-tabs ghp-import
+```
 
-------
-## Coursework
-   - Template and description
+1. **Build** with the outputs already saved in the notebooks. Add this to the end of `_config.yml` for the build (or keep it there):
 
-------
-## References
-[1] Estrada E., The structure of complex networks: theory and applications (2012)
+   ```yaml
+   execute:
+     execute_notebooks: "off"
+   ```
 
-[2] Newman M., Networks: an introduction (2010)
+   then run `jupyter-book build .`
+2. **Publish** the HTML to the `gh-pages` branch, which GitHub Pages serves:
 
-[3] Buchanan M. Networks in cell biology (2010)
+   ```
+   ghp-import -n -p -f _build/html
+   ```
 
-
-------
-## Supplementary Video Lectures
-Steven Strogatz: How things tend to synch up. YouTube. https://www.youtube.com/watch?v=aSNrKS-sCE0
-
-
-------
-## Popular Press Reading
-Watts, D., 2003. SIX DEGREES The Science of a Connected Age. Vintage.
+Only the pages listed in `_toc.yml` are built.
